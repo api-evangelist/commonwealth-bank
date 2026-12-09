@@ -72,8 +72,11 @@ Commonwealth Bank of Australia (CBA) is Australia's largest bank by market capit
 
 Everything profiled for Commonwealth Bank is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/commonwealth-bank/](https://apis.io/providers/commonwealth-bank/)** — or go straight to one of the APIs or properties below.
 
-### APIs (21)
+### APIs (24)
 
+- [Commonwealth Bank Fast Payment (Credit Transfer Initiation) API](https://apis.io/apis/commonwealth-bank/cba-fast-payment-credit-transfer-api/) — Documented in CommBank's business API catalogue as the Credit Transfer Initiation / Fast Payment API: a near real-time capability that lets a business send…
+- [Commonwealth Bank NameCheck API](https://apis.io/apis/commonwealth-bank/cba-namecheck-api/) — Documented in CommBank's business API catalogue: NameCheck is a security tool that helps organisations and their customers avoid false billing scams and…
+- [Commonwealth Bank PayTo API](https://apis.io/apis/commonwealth-bank/cba-payto-api/) — Documented in CommBank's business API catalogue: PayTo is a modern digital payment solution enabling near real-time, account-to-account payments from a…
 - [CommBank Payment Gateway API](https://apis.io/apis/commonwealth-bank/cba-payment-gateway-api/) — CommBank's merchant Payment Gateway exposes a hosted REST API for online card acceptance, authorisation, capture, refunds, tokenisation, and hosted checkout…
 - [CommBank API Banking for Business](https://apis.io/apis/commonwealth-bank/commbank-app-api-banking/) — CommBank API Banking provides programmatic banking interfaces for business customers covering payments, account information, reconciliation, and direct…
 - [CommBiz](https://apis.io/apis/commonwealth-bank/commbiz/) — CommBiz is CommBank's business and corporate online banking platform supporting multi-user payments, account management, bulk payments, foreign exchange,…
@@ -83,28 +86,22 @@ Everything profiled for Commonwealth Bank is published on APIs.io rather than in
 - [CommBank Yello](https://apis.io/apis/commonwealth-bank/commbank-yello/) — CommBank Yello is the bank's customer recognition and rewards program offering eligible customers exclusive cashback offers, partner discounts, fee waivers,…
 - [Commonwealth Bank Accounts API](https://apis.io/apis/commonwealth-bank/commonwealth-bank-accounts-api-api/) — Obtain the list of accounts authorised to be shared by the customer. Account API is a consumer API. To access data you'll need the customer's…
 - [Commonwealth Bank Balances API](https://apis.io/apis/commonwealth-bank/commonwealth-bank-balances-api-api/) — Obtain the balance for a single specified account. Balances API is a consumer API. To access data you'll need the customer's consent.</p><h3…
+- [Commonwealth Bank Banking Account Balances API](https://apis.io/apis/commonwealth-bank/commonwealth-bank-banking-account-balances-api/) — Banking Account Balance endpoints
+- [Commonwealth Bank Banking Account Direct Debits API](https://apis.io/apis/commonwealth-bank/commonwealth-bank-banking-account-direct-debits-api/) — Banking Account Direct Debit endpoints
+- [Commonwealth Bank Banking Account Scheduled Payments API](https://apis.io/apis/commonwealth-bank/commonwealth-bank-banking-account-scheduled-payments-api/) — Banking Account Scheduled Payment endpoints
+- [Commonwealth Bank Banking Account Transactions API](https://apis.io/apis/commonwealth-bank/commonwealth-bank-banking-account-transactions-api/) — Banking Account Transaction endpoints
+- [Commonwealth Bank Banking Accounts API](https://apis.io/apis/commonwealth-bank/commonwealth-bank-banking-accounts-api/) — Banking Account endpoints
+- [Commonwealth Bank Banking Payees API](https://apis.io/apis/commonwealth-bank/commonwealth-bank-banking-payees-api/) — Banking Payee endpoints
+- [Commonwealth Bank Banking Products API](https://apis.io/apis/commonwealth-bank/commonwealth-bank-banking-products-api/) — Banking Product endpoints
 - [Commonwealth Bank Customer API](https://apis.io/apis/commonwealth-bank/commonwealth-bank-customer-api-api/) — Access a customer's basic contact details. The customer may choose to share their personal or organisation details. Customer API is a consumer API. To…
 - [Commonwealth Bank Payees API](https://apis.io/apis/commonwealth-bank/commonwealth-bank-payees-api-api/) — Obtain a list of pre-registered payees authorised to be shared by the customer. Payees API is a consumer API. To access data you'll need the customer's…
 - [Commonwealth Bank Products API](https://apis.io/apis/commonwealth-bank/commonwealth-bank-products-api-api/) — Get details on available CommBank products including deposit and transaction accounts, credit cards, home loans, personal loans, and offset accounts.…
 - [Commonwealth Bank Regular Payments API](https://apis.io/apis/commonwealth-bank/commonwealth-bank-regular-payments-api-api/) — Obtain the Regular Payment details authorised to be shared by the customer. Regular Payments API is a consumer API. To access data you'll need the…
 - [Commonwealth Bank Transaction API](https://apis.io/apis/commonwealth-bank/commonwealth-bank-transaction-api-api/) — Obtain the list of transactions for a CommBank account and details for each transaction. Transaction API is a consumer API. To access data you'll need the…
-- [Commonwealth Bank Accounts API](https://apis.io/apis/commonwealth-bank/commonwealth-bank-accounts-api/) — Endpoints for validating account information before making a payment.
-- [Commonwealth Bank Agreements API](https://apis.io/apis/commonwealth-bank/commonwealth-bank-agreements-api/) — Endpoints for creating, managing, and retrieving PayTo agreements between creditors and debtors.
-- [Commonwealth Bank Credit Transfer Initiations API](https://apis.io/apis/commonwealth-bank/commonwealth-bank-credit-transfer-initiations-api/) — Submit real-time credit transfer payment instructions via ISO 20022.
-- [Commonwealth Bank Discovery API](https://apis.io/apis/commonwealth-bank/commonwealth-bank-discovery-api-api/) — Obtain the status and the list of scheduled outages for the CommBank Open Banking (CDR) APIs. CommBank requests go to…
-- [Commonwealth Bank Partner API](https://apis.io/apis/commonwealth-bank/commonwealth-bank-partner-api/) — Partner API endpoints for FX quoting and trading
-- [Commonwealth Bank Payments API](https://apis.io/apis/commonwealth-bank/commonwealth-bank-payments-api/) — Endpoints for initiating, managing, and retrieving payment transactions under PayTo agreements.
-- [Commonwealth Bank Utilities API](https://apis.io/apis/commonwealth-bank/commonwealth-bank-utilities-api/) — Endpoints for auxiliary operations such as health checks and other supporting functionalities.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
-
-#### AsyncAPI (1)
-
-Event-driven and webhook contracts.
-
-- [Commonwealth Bank Webhooks](https://apis.io/asyncapis/commonwealth-bank/commonwealth-bank-webhooks/)
 
 #### MCP servers (1)
 
@@ -118,36 +115,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Commonwealth Bank Agentic Access](https://apis.io/agentic-access/commonwealth-bank/commonwealth-bank-agentic-access/)
 
-#### JSON Schema (34)
+#### JSON Schema (27)
 
 The data models the API reads and writes.
 
-- [AccountNameCheckRequest](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-account-name-check-request/)
-- [AccountNameCheckResponse](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-account-name-check-response/)
-- [AgreementValidationRequest](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-agreement-validation-request/)
-- [createAgreementPaymentRequest](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-create-agreement-payment-request/)
-- [createAgreementRequest](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-create-agreement-request/)
-- [CustomerPaymentStatusReportV12Document](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-customer-payment-status-report-v12-document/)
-- [fxDateData](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-fx-date-data/)
-- [fxQuoteData](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-fx-quote-data/)
-- [initiatingParty](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-initiating-party/)
-- [modifyAgreementRequest](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-modify-agreement-request/)
-- [modifyAgreementResponse](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-modify-agreement-response/)
-- [partnerAcceptQuoteParam](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-partner-accept-quote-param/)
-- [partnerGetQuoteParam](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-partner-get-quote-param/)
-- [quoteAccepted](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-quote-accepted/)
 - [RequestAccountIds](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-request-account-ids/)
 - [ResponseBankingAccountById](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-response-banking-account-by-id/)
+- [ResponseBankingAccountByIdV5](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-response-banking-account-by-id-v5/)
 - [ResponseBankingAccountList](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-response-banking-account-list/)
+- [ResponseBankingAccountListV3](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-response-banking-account-list-v3/)
 - [ResponseBankingAccountsBalanceById](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-response-banking-accounts-balance-by-id/)
 - [ResponseBankingAccountsBalanceList](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-response-banking-accounts-balance-list/)
 - [ResponseBankingDirectDebitAuthorisationBulkList](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-response-banking-direct-debit-authorisation-bulk-list/)
 - [ResponseBankingDirectDebitAuthorisationList](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-response-banking-direct-debit-authorisation-list/)
+- [ResponseBankingInstalmentPlanList](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-response-banking-instalment-plan-list/)
 - [ResponseBankingPayeeById](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-response-banking-payee-by-id/)
+- [ResponseBankingPayeeByIdV2](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-response-banking-payee-by-id-v2/)
 - [ResponseBankingPayeeList](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-response-banking-payee-list/)
+- [ResponseBankingPayeeListV2](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-response-banking-payee-list-v2/)
 - [ResponseBankingProductById](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-response-banking-product-by-id/)
+- [ResponseBankingProductByIdV7](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-response-banking-product-by-id-v7/)
 - [ResponseBankingProductList](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-response-banking-product-list/)
-- …and 9 more published on APIs.io
+- [ResponseBankingProductListV4](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-response-banking-product-list-v4/)
+- [ResponseBankingScheduledPaymentsBulkList](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-response-banking-scheduled-payments-bulk-list/)
+- [ResponseBankingScheduledPaymentsList](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-response-banking-scheduled-payments-list/)
+- [ResponseBankingScheduledPaymentsListV2](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-response-banking-scheduled-payments-list-v2/)
+- [ResponseBankingTransactionById](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-response-banking-transaction-by-id/)
+- [ResponseBankingTransactionByIdV3](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-response-banking-transaction-by-id-v3/)
+- [ResponseBankingTransactionList](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-response-banking-transaction-list/)
+- [ResponseBankingTransactionListV2](https://apis.io/schemas/commonwealth-bank/commonwealth-bank-response-banking-transaction-list-v2/)
+- …and 2 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -174,24 +171,32 @@ Postman and Open Collection request collections.
 - [CommBank Accounts Accounts API Regular Payments API API](https://apis.io/collections/commonwealth-bank/open-commonwealth-bank-regular-payments-api-api/)
 - [CommBank Accounts Accounts API Transaction API API](https://apis.io/collections/commonwealth-bank/open-commonwealth-bank-transaction-api-api/)
 
-#### Overlays (14)
+#### Overlays (22)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Commonwealth Bank Accounts Api Api Overlay](https://apis.io/overlays/commonwealth-bank/commonwealth-bank-accounts-api-api-overlay/)
-- [Commonwealth Bank Accounts Api Overlay](https://apis.io/overlays/commonwealth-bank/commonwealth-bank-accounts-api-overlay/)
-- [Commonwealth Bank Agreements Api Overlay](https://apis.io/overlays/commonwealth-bank/commonwealth-bank-agreements-api-overlay/)
-- [Commonwealth Bank Balances Api Api Overlay](https://apis.io/overlays/commonwealth-bank/commonwealth-bank-balances-api-api-overlay/)
-- [Commonwealth Bank Credit Transfer Initiations Api Overlay](https://apis.io/overlays/commonwealth-bank/commonwealth-bank-credit-transfer-initiations-api-overlay/)
-- [Commonwealth Bank Customer Api Api Overlay](https://apis.io/overlays/commonwealth-bank/commonwealth-bank-customer-api-api-overlay/)
-- [Commonwealth Bank Discovery Api Api Overlay](https://apis.io/overlays/commonwealth-bank/commonwealth-bank-discovery-api-api-overlay/)
-- [Commonwealth Bank Partner Api Overlay](https://apis.io/overlays/commonwealth-bank/commonwealth-bank-partner-api-overlay/)
-- [Commonwealth Bank Payees Api Api Overlay](https://apis.io/overlays/commonwealth-bank/commonwealth-bank-payees-api-api-overlay/)
-- [Commonwealth Bank Payments Api Overlay](https://apis.io/overlays/commonwealth-bank/commonwealth-bank-payments-api-overlay/)
-- [Commonwealth Bank Products Api Api Overlay](https://apis.io/overlays/commonwealth-bank/commonwealth-bank-products-api-api-overlay/)
-- [Commonwealth Bank Regular Payments Api Api Overlay](https://apis.io/overlays/commonwealth-bank/commonwealth-bank-regular-payments-api-api-overlay/)
-- [Commonwealth Bank Transaction Api Api Overlay](https://apis.io/overlays/commonwealth-bank/commonwealth-bank-transaction-api-api-overlay/)
-- [Commonwealth Bank Utilities Api Overlay](https://apis.io/overlays/commonwealth-bank/commonwealth-bank-utilities-api-overlay/)
+- [Commonwealth Bank Accounts Api Api Phrasing Overlay](https://apis.io/overlays/commonwealth-bank/commonwealth-bank-accounts-api-api-phrasing-overlay/)
+- [Commonwealth Bank Balances Api Api Phrasing Overlay](https://apis.io/overlays/commonwealth-bank/commonwealth-bank-balances-api-api-phrasing-overlay/)
+- [Commonwealth Bank Banking Account Balances Api Phrasing Overlay](https://apis.io/overlays/commonwealth-bank/commonwealth-bank-banking-account-balances-api-phrasing-overlay/)
+- [Commonwealth Bank Banking Account Direct Debits Api Phrasing Overlay](https://apis.io/overlays/commonwealth-bank/commonwealth-bank-banking-account-direct-debits-api-phrasing-overlay/)
+- [Commonwealth Bank Banking Account Scheduled Payments Api Phrasing Overlay](https://apis.io/overlays/commonwealth-bank/commonwealth-bank-banking-account-scheduled-payments-api-phrasing-overlay/)
+- [Commonwealth Bank Banking Account Transactions Api Phrasing Overlay](https://apis.io/overlays/commonwealth-bank/commonwealth-bank-banking-account-transactions-api-phrasing-overlay/)
+- [Commonwealth Bank Banking Accounts Api Phrasing Overlay](https://apis.io/overlays/commonwealth-bank/commonwealth-bank-banking-accounts-api-phrasing-overlay/)
+- [Commonwealth Bank Banking Payees Api Phrasing Overlay](https://apis.io/overlays/commonwealth-bank/commonwealth-bank-banking-payees-api-phrasing-overlay/)
+- [Commonwealth Bank Banking Products Api Phrasing Overlay](https://apis.io/overlays/commonwealth-bank/commonwealth-bank-banking-products-api-phrasing-overlay/)
+- [Commonwealth Bank Cdr Accounts Overlay](https://apis.io/overlays/commonwealth-bank/commonwealth-bank-cdr-accounts-overlay/)
+- [Commonwealth Bank Cdr Balances Overlay](https://apis.io/overlays/commonwealth-bank/commonwealth-bank-cdr-balances-overlay/)
+- [Commonwealth Bank Cdr Customer Overlay](https://apis.io/overlays/commonwealth-bank/commonwealth-bank-cdr-customer-overlay/)
+- [Commonwealth Bank Cdr Payees Overlay](https://apis.io/overlays/commonwealth-bank/commonwealth-bank-cdr-payees-overlay/)
+- [Commonwealth Bank Cdr Products Overlay](https://apis.io/overlays/commonwealth-bank/commonwealth-bank-cdr-products-overlay/)
+- [Commonwealth Bank Cdr Regular Payments Overlay](https://apis.io/overlays/commonwealth-bank/commonwealth-bank-cdr-regular-payments-overlay/)
+- [Commonwealth Bank Cdr Transactions Overlay](https://apis.io/overlays/commonwealth-bank/commonwealth-bank-cdr-transactions-overlay/)
+- [Commonwealth Bank Cds Banking Overlay](https://apis.io/overlays/commonwealth-bank/commonwealth-bank-cds-banking-overlay/)
+- [Commonwealth Bank Customer Api Api Phrasing Overlay](https://apis.io/overlays/commonwealth-bank/commonwealth-bank-customer-api-api-phrasing-overlay/)
+- [Commonwealth Bank Payees Api Api Phrasing Overlay](https://apis.io/overlays/commonwealth-bank/commonwealth-bank-payees-api-api-phrasing-overlay/)
+- [Commonwealth Bank Products Api Api Phrasing Overlay](https://apis.io/overlays/commonwealth-bank/commonwealth-bank-products-api-api-phrasing-overlay/)
+- [Commonwealth Bank Regular Payments Api Api Phrasing Overlay](https://apis.io/overlays/commonwealth-bank/commonwealth-bank-regular-payments-api-api-phrasing-overlay/)
+- [Commonwealth Bank Transaction Api Api Phrasing Overlay](https://apis.io/overlays/commonwealth-bank/commonwealth-bank-transaction-api-api-phrasing-overlay/)
 
 #### Governance rules (1)
 
@@ -212,25 +217,12 @@ The permissions the API asks for.
 
 - [Commonwealth Bank Scopes](https://apis.io/scopes/commonwealth-bank/commonwealth-bank-scopes/)
 
-#### Plans and pricing (1)
-
-Published plans, tiers and prices.
-
-- [Commonwealth Bank Plans Pricing](https://apis.io/plans/commonwealth-bank/commonwealth-bank-plans-pricing/)
-
-#### Rate limits (1)
-
-Published request limits.
-
-- [Commonwealth Bank Rate Limits](https://apis.io/rate-limits/commonwealth-bank/commonwealth-bank-rate-limits/)
-
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.commbank.com.au/)
-- [Documentation](https://www.commbank.com.au/developer/documentation)
-- [Getting started](https://www.commbank.com.au/developer)
+- [Documentation](https://docs.commbank.com.au/)
 - [API reference](https://consumerdatastandardsaustralia.github.io/standards/)
 - [Support](https://www.commbank.com.au/support.html)
 - [Blog](https://www.commbank.com.au/newsroom.html)
@@ -239,46 +231,51 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Terms of service](https://developer.api.commbank.com.au/terms-of-use)
 - [Privacy policy](https://www.commbank.com.au/support/privacy.html)
 - [GitHub](https://github.com/commbank)
-- [Status](https://www.commbank.com.au/developer/Documentation/specification/Discovery)
+- [Status](https://api.commbank.com.au/public/cds-au/v1/discovery/status)
 
 ## API Evangelist rating
 
-**Kin Score 39.4** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 50.4** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 69.6 |
-| Contract quality | 12.5 |
-| Contract governance | 18.2 |
-| Operational transparency | 36.8 |
+| Contract quality | 13.6 |
+| Contract governance | 31.8 |
+| Operational transparency | 35.7 |
 | Developer ergonomics | 58.9 |
-| Access clarity | 35.5 |
+| Access clarity | 78.3 |
 
-**Agent readiness 30.5** — agent-ready
+**Agent readiness 39.9** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
-| Reversibility Documented | — |
+| Reversibility Documented | na |
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
-| Idempotency | — |
+| Idempotency | na |
 | Error Semantics | verified |
-| OpenAPI Examples | — |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | verified |
 | Event Surface Described | — |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | na |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 48.0** — Banking & Open Finance
 
